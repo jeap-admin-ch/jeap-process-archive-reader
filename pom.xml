@@ -34,7 +34,7 @@
 
     <artifactId>jeap-process-archive-reader</artifactId>
     <name>${project.groupId}:${project.artifactId}</name>
-    <version>12.3.1-SNAPSHOT</version>
+    <version>12.3.2-SNAPSHOT</version>
 
     <properties>
         <maven.javadoc.skip>false</maven.javadoc.skip>
